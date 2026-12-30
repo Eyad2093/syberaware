@@ -14,7 +14,7 @@ WORKDIR /client
 
 # Install dependencies first (cached unless package*.json changes)
 COPY src/ibt-client/package*.json ./
-RUN npm ci
+RUN npm install --no-audit --no-fund
 
 # Copy the rest of the frontend and build it
 COPY src/ibt-client/ ./
