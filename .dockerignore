@@ -1,0 +1,30 @@
+# Dependencies and build output (rebuilt inside the image)
+node_modules
+**/node_modules
+**/bin
+**/obj
+**/dist
+
+# Git and local databases
+.git
+*.db
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Local working folders (never part of the deployed app)
+my-project
+migration-work
+
+# Other files in this repo that the image does not need
+syberaware
+design
+Figma PNGS
+images
+/*.docx
+/*.mp3
+!src/ibt-client/public/sounds/*.mp3
+.vercel
+**/.vercel
+.vs
+**/.vs

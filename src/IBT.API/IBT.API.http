@@ -1,0 +1,6 @@
+@IBT.API_HostAddress = http://localhost:5062
+
+GET {{IBT.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

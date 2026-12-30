@@ -4,3 +4,11 @@ dist
 *.log
 .DS_Store
 Thumbs.db
+
+# .NET build output and local SQLite databases
+bin/
+obj/
+.vs/
+*.db
+*.db-shm
+*.db-wal
